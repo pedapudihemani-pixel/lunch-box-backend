@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/customersview.tsx","./src/components/dashboardview.tsx","./src/components/locationsbroadcastview.tsx","./src/components/loginview.tsx","./src/components/ordersview.tsx","./src/components/partnersview.tsx","./src/components/payoutsview.tsx","./src/types/index.ts"],"version":"5.9.3"}
